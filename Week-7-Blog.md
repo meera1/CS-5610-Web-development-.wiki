@@ -6,6 +6,8 @@ Things I did this week:
 To-Do:
 * Reaserch on possible techniques might be used to implement my final project
 
+
+
 Professor Jose's Advice: 
 * While naming the collections in the database, don't name them in the plural forms
 * To make the web pages persistant, store the data in database
