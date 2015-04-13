@@ -16,6 +16,7 @@ Professor Jose's Advice:
        and thus implement the future experiments accordingly
 
 * In the JQuery experiments, suppose we have a selector as shown below:
+    
     A]    <code>
         $("#p1").css("color", "red").slideUp(2000).slideDown(2000);
           </code>
