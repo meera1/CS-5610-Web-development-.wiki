@@ -6,4 +6,4 @@ Things I did today:
 To-Do:
 
 1) I have to ask Prof. Jose my doubts
-2) 
+2) Then I will work on making my web scraping functionality more dynamic during run time.
