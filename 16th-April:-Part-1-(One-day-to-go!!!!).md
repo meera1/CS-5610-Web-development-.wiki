@@ -7,4 +7,4 @@ Things I did today:
 To-Do:
 
 * Currently, I am hosting my website on OpenShift
-* Then I will we working on making my web scraping functionality more dynamic during run time.
+*  Then I will work on making my web scraping functionality more dynamic during run time.
